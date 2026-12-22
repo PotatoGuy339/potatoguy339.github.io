@@ -1,0 +1,16 @@
+title: Keith Chan
+url: https://potatoguy339.github.io
+baseurl: ""
+theme: null
+markdown: kramdown
+collections:
+  explorations:
+    output: true
+    permalink: /explorations/:name/
+defaults:
+  - scope:
+      path: ""
+      type: explorations
+    values:
+      layout: exploration
+exclude: [README.md, template.md, template.html]

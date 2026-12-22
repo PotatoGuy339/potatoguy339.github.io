@@ -1,0 +1,21 @@
+<details id="mseas"><summary><small>2022</small><div>What happens when dense water flows over lighter water?<em>MIT · Multidisciplinary Simulation, Estimation, and Assimilation Systems</em></div></summary>
+<article>
+<p>Cold, dense water sinks. But what happens if the wind is also pushing it sideways? I studied how these two motions compete at MIT’s MSEAS lab.</p>
+<p>Through the Research Science Institute, I set up simulations in the lab’s C++ ocean model, which uses a hybridizable discontinuous Galerkin method. I modelled a slice of ocean 30 km long and 50 m deep. We chose those dimensions based on observations from the Alboran Sea.</p>
+<figure>
+<a href="assets/images/ocean-setup.png"><img src="assets/images/ocean-setup.png" width="2160" height="1215" loading="lazy" alt="Wind pushes a cold, dense surface layer to the right over lighter water. Arrows show the flow slowing with depth."></a>
+<figcaption>Slide 14 · The dark blue layer is denser. Imagine a small dip in its lower edge. As the dense water sinks into the dip, it pushes lighter water up on either side. The dip grows into a finger. That’s the Rayleigh–Taylor instability.</figcaption>
+</figure>
+<p>I varied the inflow speed, how much of the inlet the dense water occupied, and how freely the water could slide along the bottom. Here’s what happened when I changed just the speed.</p>
+<figure class="inflow">
+<div class="speed-label"><label for="inlet">Inflow speed</label><output for="inlet" id="speed-value">0.4 m/s</output></div>
+<input id="inlet" type="range" min="1" max="9" step="1" value="4" aria-valuetext="0.4 metres per second">
+<div class="speed-label"><span>0.1 m/s</span><span>0.9 m/s</span></div>
+<svg id="snapshots" viewBox="176 157.8 346 36.8" role="img" aria-label="Three successive density snapshots from the selected simulation. Red fingers sink into blue water."><image href="assets/images/ocean-speed.png" width="720" height="405"/></svg>
+<div class="times"><span>Step 20</span><span>Step 40</span><span>Step 80</span></div>
+<figcaption>Slide 17 · Move the slider to compare runs. Follow the dense water (red) from left to right as it sinks into the lighter water (blue). <a href="assets/images/ocean-speed.png">See all nine runs together ↗</a></figcaption>
+</figure>
+<p>At 0.1 m/s the dense water sank almost straight away. At higher speeds the flow carried the fingers downstream. In these runs, the fingers formed most readily somewhere in between, at about <strong>0.3–0.5 m/s</strong>.</p>
+<p>Many ocean models use the hydrostatic approximation. They assume that the weight of the water above a point determines the pressure there. That saves a lot of computation, but it leaves out vertical acceleration. These sinking fingers are a good example of where that assumption can break down, especially if you’re trying to track how water carries carbon or pollutants below the surface.</p>
+<p class="paperlinks"><a href="https://drive.google.com/file/d/1aA4tMU3O52XV9crZbh2Ozv3ImDJdloTG/view">Read my report (PDF) ↗</a><a href="https://docs.google.com/presentation/d/1vaukLfHTH5B5CAoLIpXP4AlzF79f5QGk6itlNIHvMCo/preview">Presentation slides ↗</a></p>
+</article></details>

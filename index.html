@@ -1,0 +1,31 @@
+---
+layout: null
+---
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keith Chan — Physics &amp; music</title>
+<meta name="description" content="Keith Chan, Natural Sciences student at Cambridge. Research on fluids and music for poetry and film.">
+<link rel="stylesheet" href="style.css">
+<header><a class="logo" href="./" aria-label="Keith Chan home">K<span>C</span></a><nav><a href="#explorations">Explorations</a><a href="#research">Research</a><a href="#music">Music</a><a href="reading.html">Reading</a><a href="cv.html">CV ↗</a></nav></header>
+<main><div class="hero"><div><h1>Keith Chan</h1>
+<p>I’m a first-year Natural Sciences student from Singapore at St Catharine’s College, Cambridge.</p>
+<p>I study physics, maths, earth sciences and experimental psychology.</p>
+<p>I also play keys and <a href="#music">write music</a>.</p>
+<div class="links"><a href="mailto:kc758@cam.ac.uk">Email ↗</a><a href="https://www.linkedin.com/in/keith-chan-soong-lin/">LinkedIn ↗</a></div></div>
+<figure><canvas width="1200" height="900" aria-label="Illustration of a standing wave on a circular surface"></canvas><figcaption><button id="mode">Mode 04 ↻</button><button id="play">Ⅱ Pause</button><span class="drum">(i really like these drumhead solutions)</span></figcaption></figure></div>
+<section id="explorations"><h2>Explorations</h2>
+{% assign entries = site.explorations | sort: 'date' | reverse %}
+{% for entry in entries %}
+<a class="row" href="{{ entry.url | relative_url }}"><small>{{ entry.date | date: "%Y" }}</small><div>{{ entry.title | escape }}<em>{{ entry.summary | escape }}</em></div></a>
+{% endfor %}
+{% include greenland.html %}
+</section>
+<section id="research"><h2>Research</h2>
+{% include faraday.html %}
+
+{% include mseas.html %}
+
+</section>
+{% include music.html %}
+</main>
+<footer><a href="mailto:kc758@cam.ac.uk">kc758@cam.ac.uk</a><a href="#">Back to top ↑</a></footer>
+<script src="wave.js"></script></html>

@@ -1,0 +1,134 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reading · Keith Chan</title><link rel="stylesheet" href="style.css">
+<style>
+main{padding:56px 0}h1{font-size:clamp(52px,7vw,78px);margin-bottom:18px}
+main>p{max-width:620px;font-size:20px}form{display:flex;gap:14px;flex-wrap:wrap;align-items:end;margin:36px 0 14px}
+label{flex:1 1 155px;font:14px Arial;color:#435265}label:first-child{flex:2 1 230px}
+input,select{margin-top:8px;border:1px solid #aeb8c2;border-radius:4px;background:transparent;color:var(--ink);width:100%;height:45px;padding:0 10px;font:16px Arial}
+form button{height:45px;font:15px Arial}
+output{display:block;color:var(--blue);font:14px monospace;margin:22px 0 12px}
+table{border-collapse:collapse;width:100%;text-align:left}
+th,td{border-bottom:1px solid var(--line);padding:14px 18px 14px 0;vertical-align:top}
+th{border-top:1px solid var(--line);color:#45556b;font:14px Arial}
+td{font:15px/1.45 Arial;color:#435064}td:first-child{width:46%;font:20px/1.3 Georgia;color:var(--ink)}
+td:nth-child(2){width:26%}td small{display:block;margin-top:4px;font:italic 15px Georgia}td:last-child{padding-right:0}
+tbody tr:hover{background:#f1f2ed}
+@media(max-width:720px){main{padding:35px 0}label:first-child{flex-basis:100%}label{flex-basis:42%}form{gap:10px}form button{height:auto}thead{position:absolute;clip-path:inset(100%)}table,tbody{display:block}tbody tr{display:block;padding:14px 0;border-top:1px solid var(--line)}td,td:first-child,td:nth-child(2){display:block;width:100%;padding:3px 0;border:none}td:nth-child(n+3){display:inline;font-size:13px;color:var(--blue);padding-right:10px}}
+[hidden]{display:none!important}
+</style>
+<header><a class="logo" href="./" aria-label="Keith Chan home">K<span>C</span></a><a href="./">← Home</a></header>
+<main><h1>Reading</h1><p>Some things I’ve looked at over the years. A few of these I got about two chapters into. For some of the papers I only read the abstract.</p>
+<form id="filters"><label>Search<input type="search" placeholder="Title, author or subject" id="q"></label>
+<label>Subject<select id="subject"><option value="">All subjects</option></select></label>
+<label>Type<select id="kind"><option value="">All types</option><option value="Book">Books</option><option value="Paper">Papers</option><option value="Topic">Topics</option></select></label>
+<label>Sort by<select id="sort"><option value="0">Title</option><option value="1">Author</option><option value="2">Subject</option><option value="3">Type</option></select></label><button type="reset">Reset</button></form>
+<output id="total" aria-live="polite"></output>
+<table aria-label="Reading list"><thead><tr><th>Title or topic</th><th>Author</th><th>Subject</th><th>Type</th></tr></thead>
+<tbody>
+<tr><td>A Reassessment of Outer-Rise Seismicity and Its Implications for the Mechanics of Oceanic Lithosphere</td><td>Craig, Copley &amp; Jackson</td><td>Earth & planets</td><td>Paper</td></tr>
+<tr><td>Acoustic Confusions in Immediate Memory</td><td>R. Conrad</td><td>Psychology</td><td>Paper</td></tr>
+<tr><td>Adorable Woman, Expert Man: Changing Gender Images of Women and Men in Management</td><td>Erich Kirchler</td><td>Psychology</td><td>Paper</td></tr>
+<tr><td>Adults in the Room</td><td>Yanis Varoufakis</td><td>Economics</td><td>Book</td></tr>
+<tr><td>Amusing Ourselves to Death</td><td>Neil Postman</td><td>Society & politics</td><td>Book</td></tr>
+<tr><td>An Enquiry Concerning Human Understanding<small>Excerpts</small></td><td>David Hume</td><td>Philosophy</td><td>Book</td></tr>
+<tr><td>Animal models and human behaviour</td><td>Roberts</td><td>Psychology</td><td>Topic</td></tr>
+<tr><td>Anti-Oedipus<small>First few chapters</small></td><td>Gilles Deleuze &amp; Félix Guattari</td><td>Philosophy</td><td>Book</td></tr>
+<tr><td>Bargaining and the evolution of fairness</td><td>Brian Skyrms</td><td>Philosophy</td><td>Topic</td></tr>
+<tr><td>Checkerboards and Shatterbelts</td><td>Philip Kelly</td><td>Society & politics</td><td>Book</td></tr>
+<tr><td>Churchill</td><td>Paul Johnson</td><td>History</td><td>Book</td></tr>
+<tr><td>Conscious Visual Perception Without V1</td><td>Barbur et al.</td><td>Psychology</td><td>Paper</td></tr>
+<tr><td>Context-Dependent Memory in Two Natural Environments: On Land and Underwater</td><td>Godden &amp; Baddeley</td><td>Psychology</td><td>Paper</td></tr>
+<tr><td>Controls on Rapid Supraglacial Lake Drainage in West Greenland: An Exploratory Data Analysis Approach</td><td>Williamson et al.</td><td>Earth & planets</td><td>Paper</td></tr>
+<tr><td>Critique of Pure Reason<small>Excerpts</small></td><td>Immanuel Kant</td><td>Philosophy</td><td>Book</td></tr>
+<tr><td>Deficits in Strategy Application Following Frontal Lobe Damage in Man</td><td>Shallice &amp; Burgess</td><td>Psychology</td><td>Paper</td></tr>
+<tr><td>Designing Data-Intensive Applications<small>Excerpts</small></td><td>Martin Kleppmann</td><td>Maths & computing</td><td>Book</td></tr>
+<tr><td>Destabilisation of the Subpolar North Atlantic Prior to the Little Ice Age</td><td>Arellano-Nava et al.</td><td>Earth & planets</td><td>Paper</td></tr>
+<tr><td>Different Activation Patterns in the Visual Cortex of Late and Congenitally Blind Subjects</td><td>Büchel et al.</td><td>Psychology</td><td>Paper</td></tr>
+<tr><td>Diplomacy</td><td>Henry Kissinger</td><td>Society & politics</td><td>Book</td></tr>
+<tr><td>Dune</td><td>Frank Herbert</td><td>Fiction</td><td>Book</td></tr>
+<tr><td>Effortless Mastery</td><td>Kenny Werner</td><td>Music & writing</td><td>Book</td></tr>
+<tr><td>Einstein: His Life and Universe</td><td>Walter Isaacson</td><td>History</td><td>Book</td></tr>
+<tr><td>End Times</td><td>Peter Turchin</td><td>Society & politics</td><td>Book</td></tr>
+<tr><td>Equity as Meta-Law</td><td>Henry E. Smith</td><td>Society & politics</td><td>Paper</td></tr>
+<tr><td>Experimental Evidence of Massive-Scale Emotional Contagion Through Social Networks</td><td>Kramer et al.</td><td>Psychology</td><td>Paper</td></tr>
+<tr><td>Fear and Panic in Humans with Bilateral Amygdala Damage</td><td>Feinstein et al.</td><td>Psychology</td><td>Paper</td></tr>
+<tr><td>Global Lead-Lag Changes Between Climate Variability Series Coincide with Major Phase Shifts in the Pacific Decadal Oscillation</td><td>Seip et al.</td><td>Earth & planets</td><td>Paper</td></tr>
+<tr><td>Gödel, Escher, Bach<small>First two chapters</small></td><td>Douglas Hofstadter</td><td>Maths & computing</td><td>Book</td></tr>
+<tr><td>Heidegger: A Guide for the Perplexed</td><td>David R. Cerbone</td><td>Philosophy</td><td>Book</td></tr>
+<tr><td>Heisenberg in the Atomic Age</td><td>Cathryn Carson</td><td>History</td><td>Book</td></tr>
+<tr><td>How long does it take to stop?</td><td>—</td><td>Psychology</td><td>Topic</td></tr>
+<tr><td>How to Make an Inca Mummy</td><td>Christopher Heaney</td><td>History</td><td>Paper</td></tr>
+<tr><td>How to Read Lacan</td><td>Slavoj Žižek</td><td>Philosophy</td><td>Book</td></tr>
+<tr><td>Imagined Communities</td><td>Benedict Anderson</td><td>Society & politics</td><td>Book</td></tr>
+<tr><td>Immortality</td><td>Milan Kundera</td><td>Fiction</td><td>Book</td></tr>
+<tr><td>Inverted-U–Shaped Dopamine Actions on Human Working Memory and Cognitive Control</td><td>Cools &amp; D’Esposito</td><td>Psychology</td><td>Paper</td></tr>
+<tr><td>L-Dopa Medication Remediates Cognitive Inflexibility, but Increases Impulsivity in Patients with Parkinson’s Disease</td><td>Cools et al.</td><td>Psychology</td><td>Paper</td></tr>
+<tr><td>Learn to Earn</td><td>Peter Lynch &amp; John Rothchild</td><td>Economics</td><td>Book</td></tr>
+<tr><td>Letters to a Young Poet</td><td>Rainer Maria Rilke</td><td>Music & writing</td><td>Book</td></tr>
+<tr><td>Mathematica: A Secret World of Intuition and Curiosity</td><td>David Bessis</td><td>Maths & computing</td><td>Book</td></tr>
+<tr><td>Memory errors in British postcodes</td><td>R. Conrad</td><td>Psychology</td><td>Topic</td></tr>
+<tr><td>Motion awareness and feedback from V5 to V1</td><td>Silvanto et al.</td><td>Psychology</td><td>Topic</td></tr>
+<tr><td>My Brilliant Friend</td><td>Elena Ferrante</td><td>Fiction</td><td>Book</td></tr>
+<tr><td>Neural Coding During Active Somatosensation Revealed Using Illusory Touch</td><td>O’Connor et al.</td><td>Psychology</td><td>Paper</td></tr>
+<tr><td>Neurochemical Modulation of Response Inhibition and Probabilistic Learning in Humans</td><td>Chamberlain et al.</td><td>Psychology</td><td>Paper</td></tr>
+<tr><td>Neurophysiological Investigation of the Basis of the fMRI Signal</td><td>Logothetis et al.</td><td>Psychology</td><td>Paper</td></tr>
+<tr><td>On Icicle Ripples</td><td>M. Grae Worster</td><td>Earth & planets</td><td>Paper</td></tr>
+<tr><td>On the Mechanisms of Icicle Evolution</td><td>Neufeld et al.</td><td>Earth & planets</td><td>Paper</td></tr>
+<tr><td>On the Rate of Gain of Information</td><td>W. E. Hick</td><td>Psychology</td><td>Paper</td></tr>
+<tr><td>On the Relative Importance of the Driving Forces of Plate Motion</td><td>Backus, Park &amp; Garbasz</td><td>Earth & planets</td><td>Paper</td></tr>
+<tr><td>On the Speed of Mental Processes</td><td>F. C. Donders</td><td>Psychology</td><td>Paper</td></tr>
+<tr><td>Philosophical Foundations of Neuroscience<small>Excerpts</small></td><td>M. R. Bennett &amp; P. M. S. Hacker</td><td>Philosophy</td><td>Book</td></tr>
+<tr><td>Princes of the Yen</td><td>Richard Werner</td><td>Economics</td><td>Book</td></tr>
+<tr><td>Principles for Dealing with the Changing World Order<small>Excerpts</small></td><td>Ray Dalio</td><td>Economics</td><td>Book</td></tr>
+<tr><td>Reasons and Persons<small>Excerpts</small></td><td>Derek Parfit</td><td>Philosophy</td><td>Book</td></tr>
+<tr><td>Role of the Primate Amygdala in Fear-Potentiated Startle: Effects of Chronic Lesions in the Rhesus Monkey</td><td>Antoniadis et al.</td><td>Psychology</td><td>Paper</td></tr>
+<tr><td>Saturation of the Rod Mechanism of the Retina at High Levels of Stimulation</td><td>Aguilar &amp; Stiles</td><td>Psychology</td><td>Paper</td></tr>
+<tr><td>Serotonin Modulates Behavioral Reactions to Unfairness</td><td>Crockett et al.</td><td>Psychology</td><td>Paper</td></tr>
+<tr><td>Subaltern Technologies and Early Modernity in the Atlantic World</td><td>Marcy Norton</td><td>History</td><td>Paper</td></tr>
+<tr><td>Sweetness and Power</td><td>Sidney W. Mintz</td><td>History</td><td>Book</td></tr>
+<tr><td>Temporal Dynamics of Brain Activation During a Working Memory Task</td><td>Cohen et al.</td><td>Psychology</td><td>Paper</td></tr>
+<tr><td>The Agony of Eros</td><td>Byung-Chul Han</td><td>Philosophy</td><td>Book</td></tr>
+<tr><td>The Black Jacobins</td><td>C. L. R. James</td><td>History</td><td>Book</td></tr>
+<tr><td>The California-Kepler Survey. III. A Gap in the Radius Distribution of Small Planets</td><td>Fulton et al.</td><td>Earth & planets</td><td>Paper</td></tr>
+<tr><td>The Culture of Narcissism</td><td>Christopher Lasch</td><td>Society & politics</td><td>Book</td></tr>
+<tr><td>The Diffusion Decision Model: Theory and Data for Two-Choice Decision Tasks</td><td>Ratcliff &amp; McKoon</td><td>Psychology</td><td>Paper</td></tr>
+<tr><td>The Jakarta Method</td><td>Vincent Bevins</td><td>History</td><td>Book</td></tr>
+<tr><td>The Occurrence and Architecture of Exoplanetary Systems</td><td>Winn &amp; Fabrycky</td><td>Earth & planets</td><td>Paper</td></tr>
+<tr><td>The Peloponnesian War<small>Readers and commentaries</small></td><td>Various authors</td><td>History</td><td>Topic</td></tr>
+<tr><td>The Picture of Dorian Gray</td><td>Oscar Wilde</td><td>Fiction</td><td>Book</td></tr>
+<tr><td>The Relation of the Time of a Judgment to Its Accuracy</td><td>V. A. C. Henmon</td><td>Psychology</td><td>Paper</td></tr>
+<tr><td>The Road to Los Angeles</td><td>John Fante</td><td>Fiction</td><td>Book</td></tr>
+<tr><td>The Romans</td><td>Edward J. Watts</td><td>History</td><td>Book</td></tr>
+<tr><td>The Stranger</td><td>Albert Camus</td><td>Fiction</td><td>Book</td></tr>
+<tr><td>The Sun Also Rises</td><td>Ernest Hemingway</td><td>Fiction</td><td>Book</td></tr>
+<tr><td>The Three-Body Problem</td><td>Liu Cixin</td><td>Fiction</td><td>Book</td></tr>
+<tr><td>The Unbearable Lightness of Being</td><td>Milan Kundera</td><td>Fiction</td><td>Book</td></tr>
+<tr><td>The Wages of Destruction</td><td>Adam Tooze</td><td>History</td><td>Book</td></tr>
+<tr><td>The World for Sale</td><td>Javier Blas &amp; Jack Farchy</td><td>Economics</td><td>Book</td></tr>
+<tr><td>View Through a Window May Influence Recovery from Surgery</td><td>Roger S. Ulrich</td><td>Psychology</td><td>Paper</td></tr>
+<tr><td>Willful Modulation of Brain Activity in Disorders of Consciousness</td><td>Monti et al.</td><td>Psychology</td><td>Paper</td></tr>
+</tbody></table>
+</main><footer><a href="./">← Home</a><a href="#">Back to top ↑</a></footer>
+<script>
+const byId=id=>document.getElementById(id),list=document.querySelector('tbody'), rows=Array.from(list.rows);
+const value=(r,i)=>r.cells[i].firstChild.textContent;
+const normal=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f’']/g,'').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+const topics=[...new Set(rows.map(r=>value(r,2)))].sort();
+topics.forEach(t=>byId('subject').add(new Option(t,t)));
+function refresh(){
+ const terms=normal(byId('q').value).split(' '),sub=byId('subject').value,kind=byId('kind').value,col=Number(byId('sort').value);
+ let n=0;
+ rows.sort((a,b)=>value(a,col).localeCompare(value(b,col),'en')||value(a,0).localeCompare(value(b,0),'en'));
+ for(const row of rows){
+ const words=normal(Array.from(row.cells,c=>c.textContent).join(' '));
+ row.hidden=!!((sub&&value(row,2)!==sub)||(kind&&value(row,3)!==kind)||!terms.every(t=>words.includes(t)));
+ if(!row.hidden)n++;
+ list.append(row)
+ }
+ byId('total').textContent=n?n+' of '+rows.length+' entries':'No matches. Try another search or reset the filters.'
+}
+byId('filters').oninput=refresh;
+byId('filters').onreset=()=>requestAnimationFrame(refresh);
+byId('filters').onsubmit=e=>e.preventDefault();
+refresh()
+</script></html>
