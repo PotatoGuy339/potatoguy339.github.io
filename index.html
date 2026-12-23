@@ -11,7 +11,7 @@ layout: null
 <p>I study physics, maths, earth sciences and experimental psychology.</p>
 <p>I also play keys and <a href="#music">write music</a>.</p>
 <div class="links"><a href="mailto:kc758@cam.ac.uk">Email ↗</a><a href="https://www.linkedin.com/in/keith-chan-soong-lin/">LinkedIn ↗</a></div></div>
-<figure><canvas width="1200" height="900" aria-label="Illustration of a standing wave on a circular surface"></canvas><figcaption><button id="mode">Mode 04 ↻</button><button id="play">Ⅱ Pause</button><span class="drum">(i really like these drumhead solutions)</span></figcaption></figure></div>
+<figure><canvas width="1200" height="900" role="button" tabindex="0" aria-label="Play the drumhead. Press Enter or Space to strike the centre." style="cursor:pointer;touch-action:manipulation"></canvas><figcaption><button id="mode">Mode 04 ↻</button><button id="play">Ⅱ Pause</button><span class="drum">(tap the drumhead to hear it)</span></figcaption></figure></div>
 <section id="explorations"><h2>Explorations</h2>
 {% assign entries = site.explorations | sort: 'date' | reverse %}
 {% for entry in entries %}
